@@ -2,6 +2,14 @@
 #include "../miryoku_zmk/miryoku/mapping/34/ferris.h"
 #include "../miryoku_zmk/miryoku/miryoku.dtsi"
 
+&u_mt {
+    quick-tap-ms = <100>;
+};
+
+&u_lt {
+    quick-tap-ms = <100>;
+};
+
 /* Keep Studio unlock available without changing Miryoku's generated layers. */
 / {
     combos {
