@@ -202,12 +202,19 @@ switch, and `--` is unavailable on the physical Ferris layout.
 ### Mouse
 
 ```text
- Boot     -> Tap   -> Extra -> Base   --         Redo     Paste     Copy     Cut      Undo
- GUI      ALT      CTRL     SHIFT    --         Mouse L  Mouse D   Mouse U   Mouse R  --
- --       RALT     -> Sym   -> Mouse --         Wheel L  Wheel D   Wheel U   Wheel R  --
+ Boot     -> Tap   -> Extra -> Base   --         Redo     Paste     Copy     Cut      F16
+ GUI      ALT      CTRL     SHIFT    --         Mouse L  Mouse D   Mouse U   Mouse R  F17
+ --       RALT     -> Sym   -> Mouse --         Wheel L  Wheel D   Wheel U   Wheel R  F18
 
-                  --       --                BTN2     BTN1
+                 --       --                BTN2     BTN1
 ```
+
+On the Mouse layer, the rightmost keys on the first three rows send `F16`,
+`F17`, and `F18`, respectively.
+
+Mouse movement and scrolling require `CONFIG_ZMK_POINTING=y` in
+`config/cradio.conf`. The keyboard must be flashed with firmware built after
+enabling this option.
 
 ### Media
 
