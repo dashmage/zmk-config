@@ -85,7 +85,7 @@ may take a moment to reconnect after waking.
 GUI ALT CTL SFT G        H   SFT CTL ALT GUI
  Z   X   C   V   B        N   M   ,   .   /
 
-       NAV/Space  Mouse/Esc    Sym/Enter  Num/Backspace
+       NAV/Space  Mouse/Tab    Sym/Enter  Num/Backspace
 ```
 
 Home-row modifiers are:
@@ -99,16 +99,16 @@ The thumb keys are dual-function:
 
 ```text
 Left outer:  hold = Nav       tap = Space
-Left inner:  hold = Mouse     tap = Esc
+Left inner:  hold = Mouse     tap = Tab
 
 Right inner: hold = Sym       tap = Enter
 Right outer: hold = Num       tap = Backspace
 ```
 
-Press the left-inner and right-inner thumb keys together to send `Tab`:
+Press the left-outer and right-outer thumb keys together to send `Esc`:
 
 ```text
-Left inner + Right inner = Tab
+Left outer + Right outer = Esc
 ```
 
 ### Navigation
@@ -154,7 +154,7 @@ switch, and `--` is unavailable on the physical Ferris layout.
  GUI/A    ALT/S    CTRL/D   SHIFT/F  G          H        SHIFT/J  CTRL/K   ALT/L    GUI/'
  BTN/Z    ALT/X    C        V        B          N        M        ,        ALT/.    BTN/Slash
 
-                 NAV/Space Mouse/Esc          Sym/Enter Num/Backspace
+                 NAV/Space Mouse/Tab          Sym/Enter Num/Backspace
 ```
 
 ### Extra
@@ -166,7 +166,7 @@ switch, and `--` is unavailable on the physical Ferris layout.
  GUI/A    ALT/S    CTRL/D   SHIFT/F  G          H        SHIFT/J  CTRL/K   ALT/L    GUI/'
  BTN/Z    ALT/X    C        V        B          N        M        ,        ALT/.    BTN/Slash
 
-                 NAV/Space Mouse/Esc          Sym/Enter Num/Backspace
+                 NAV/Space Mouse/Tab          Sym/Enter Num/Backspace
 ```
 
 ### Tap

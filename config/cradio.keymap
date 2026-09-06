@@ -13,11 +13,11 @@
 /* Keep Studio unlock available without changing Miryoku's generated layers. */
 / {
     combos {
-        tab_thumb_combo {
+        esc_outer_thumb_combo {
             timeout-ms = <200>;
-            key-positions = <31 32>;
+            key-positions = <30 33>;
             layers = <0 1>;
-            bindings = <&kp TAB>;
+            bindings = <&kp ESC>;
         };
 
         studio_unlock_combo {
