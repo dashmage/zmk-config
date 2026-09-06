@@ -3,16 +3,23 @@
 #include "../miryoku_zmk/miryoku/miryoku.dtsi"
 
 &u_mt {
-    quick-tap-ms = <100>;
+    quick-tap-ms = <200>;
 };
 
 &u_lt {
-    quick-tap-ms = <100>;
+    quick-tap-ms = <200>;
 };
 
 /* Keep Studio unlock available without changing Miryoku's generated layers. */
 / {
     combos {
+        tab_thumb_combo {
+            timeout-ms = <200>;
+            key-positions = <31 32>;
+            layers = <0 1>;
+            bindings = <&kp TAB>;
+        };
+
         studio_unlock_combo {
             timeout-ms = <100>;
             key-positions = <4 9>;
